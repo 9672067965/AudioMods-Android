@@ -16,4 +16,4 @@
 
 ### Todo
 
-- Make a Magisk module for easy installation.
+-
