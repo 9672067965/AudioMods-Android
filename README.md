@@ -12,7 +12,9 @@
 
 ### How to install
 
-- See the Patch folder. Files are self-explanatory.
+- Download `dist/AudioMods-Android-Magisk-v1.0.zip` and install it from the Magisk app.
+- Alternatively, build the module locally with `./build_magisk_module.sh`.
+- The module combines the Dirac, Dolby Digital Plus, JamesDSP, XiaomiParts, and LesserAudioSwitch payloads.
 
 ### Todo
 
